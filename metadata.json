@@ -1,0 +1,6 @@
+{
+  "name": "MyDAXOME EDUC",
+  "description": "Plateforme d'apprentissage interactive et moderne avec gestion de cours PDF, exercices de révisions et tuteur intelligent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
